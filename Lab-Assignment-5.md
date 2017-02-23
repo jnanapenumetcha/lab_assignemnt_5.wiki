@@ -22,13 +22,13 @@ Class Id : 70
 
 4)After Signup, the image from Signup form has been used for current location.
 
+![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image7.png)
+
 ![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image4.png)
 
 ![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image5.png)
 
 
-
-![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image7.png)
 
 
 
