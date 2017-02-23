@@ -14,16 +14,22 @@ Class Id : 70
 
 ![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image2.png)
 
+![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image6.png)
+
+![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/camera.png)
+
 ![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image3.png)
+
+4)After Signup, the image from Signup form has been used for current location.
 
 ![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image4.png)
 
 ![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image5.png)
 
-![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image6.png)
+
 
 ![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/Image7.png)
 
-![](https://github.com/jnanapenumetcha/lab_assignemnt_5/blob/master/Documentation/camera.png)
 
-4)After Signup, the image from Signup form has been used for current location.
+
+
